@@ -124,11 +124,8 @@ and turning complex ideas into practical software solutions.
 - Designed a unified multi-LLM API and Docker-based backend for AWS deployment, supporting concurrent multi-user sessions with low latency.
 
 <p>
-<a href="https://github.com/Sayan-Official-32/Agentic-Platform">
-<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
-</a>
-<a href="https://sayanpaul.me">
-<img src="https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+<a href="https://chatbook-psi-brown.vercel.app/" target="_blank">
+ <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
 </a>
 </p>
 
@@ -214,32 +211,6 @@ and turning complex ideas into practical software solutions.
 </a>
 
 </div>
-
----
-
-<!-- ===================================================== -->
-<!--                    GITHUB ANALYTICS                   -->
-<!-- ===================================================== -->
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<div align="center">
-
-<a href="https://github.com/Sayan-Official-32">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Sayan-Official-32&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
-</a>
-
-<a href="https://github.com/Sayan-Official-32">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayan-Official-32&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</a>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Sayan-Official-32&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
-
----
 
 <!-- ===================================================== -->
 <!--                    CODING PROFILES                    -->
