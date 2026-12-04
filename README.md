@@ -1,109 +1,142 @@
-# <img src="https://user-images.githubusercontent.com/86871718/161140687-a001991c-2804-4a42-9ecb-2a5bc96ddaf5.gif" width="35">  Hi there, I'm Sayan Paul... nice to see you! <img src="https://user-images.githubusercontent.com/86871718/161139862-048ac7a9-9731-4b2e-abba-165538b42917.gif" width="35">
+# Hi, I'm Sayan Paul 👋
 
+### Agentic AI Developer | Generative AI | Python Backend Engineer
 
-A passionate problem solver and dedicated engineer hailing from India, I thrive on unraveling intricate challenges. My software journey revolves around harnessing the power of digital technologies such as Data Science, Artificial Intelligence, and Cloud Computing, transforming bold ideas into reality while generating substantial value for businesses and society. I take great care in the things I build.
+I build intelligent applications powered by Large Language Models, Agentic AI, and Retrieval-Augmented Generation (RAG). I enjoy designing AI agents, developing scalable backend systems, and turning complex ideas into practical software solutions.
 
-- 🔭 A Machine Learning Engineer contributing to innovative projects with a focus on building efficient solutions be it using traditional Deep Learning techniques or new age GenAI.
-- 🌱 I am constantly expanding my skills with enhanced focus in areas such as Computer Vision, Natural Language Processing and GenAI. Also updating my skills in Cloud platforms (Azure, AWS), and MLOps. I am passionate about staying at the forefront of technological advancements.
-- 🍁 In addition to my professional work, I enjoy teaching Python, Data Science, Artificial Intelligence, Machine Learning, and Deep Learning.
-- ⚡ Fun fact: Since childhood, I have had a deep love for arts, particularly painting, drawing, and sketching. At one point, I even aspired to become a full-time artist! 😅 Now, the creative mind assists the analytical side to build innovative and useful solutions.
+- 🎓 Final-year B.Tech student in Computer Science & Engineering (AI & ML).
+- 🤖 Focused on Agentic AI, LLMs, RAG, and Multi-Agent Systems.
+- ⚙️ Building AI-powered applications using Python, FastAPI, LangChain, and LangGraph.
+- 🗄️ Experienced with PostgreSQL, pgvector, Redis, and vector search.
+- ☁️ Exploring cloud infrastructure, Docker, AWS, and CI/CD.
+- 💡 Passionate about problem-solving and building production-oriented AI solutions.
 
-- <img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:679/1*zVnWJtyGOX_kUIDm6ccCfQ.gif">
+---
 
-### 📫 <ins>Find me on the web:</ins>
+## 🛠️ Technical Skills
 
+**Programming Languages**
 
-<img align="left" width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
+Python · JavaScript
 
+**Agentic AI & Generative AI**
 
-<a href="[https://www.linkedin.com/in/Sayan-Official-32/](https://www.linkedin.com/in/sayan-paul-562497284)" target="_blank">
-  <img align="left" alt="Sayan's LinkedIn" height="30" src="https://github.com/devicons/devicon/blob/master/icons/linkedin/linkedin-original.svg" />
-</a>
+LLMs · LangChain · LangGraph · MCP · RAG · AI Agents · Multi-Agent Systems · Tool Calling · Prompt Engineering
 
-<img align="left" width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
+**Backend Development**
 
-<a href="https://leetcode.com/sayan069" target="_blank">
-  <img align="left" alt="Sayan's LeetCode" height="30" src="leetcode.png" />
-</a>
+FastAPI · Flask · REST APIs · Node.js · React.js
 
-<img align="left" width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
+**Databases & Vector Search**
 
-<a href="https://orcid.org/0000-0002-2382-7401" target="_blank">
-  <img align="left" alt="Sayan's ORCID" height="30" src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg" />
-</a>
+PostgreSQL · pgvector · Redis · MySQL · MongoDB
 
-<br />
-<br />
+**Machine Learning**
 
+Scikit-learn · TensorFlow · OpenCV · Model Evaluation
 
-### 👨‍💻 <ins>Technologies & Tools:</ins>
+**Cloud & DevOps**
 
-<!-- Using vector logos from https://www.vectorlogo.zone/ -->
-<!-- img.shields.io -->
-<!-- https://simpleicons.org/ -->
+AWS (EC2, S3, Lambda) · Docker · Git · GitHub Actions · CI/CD
+
+**Tools**
+
+VS Code · Postman · Jupyter Notebook · Ollama
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Customer-Focused No-Code AI Chatbot Builder
+
+**Tech Stack:** Python, FastAPI, React.js, LangChain, Multi-LLM, PostgreSQL, pgvector, Docker, AWS
+
+- Built a no-code platform enabling non-technical users to create and deploy production-ready AI chatbots from their own knowledge sources in under 10 minutes.
+- Implemented Retrieval-Augmented Generation (RAG) using LangChain and pgvector embeddings, reducing hallucinated responses by approximately 60% compared to base LLM outputs in internal testing.
+- Designed a unified multi-LLM API and containerized the backend with Docker for AWS deployment, supporting concurrent multi-user sessions with low latency.
+
+### 2. IoT-Based Saffron Growth Prediction System
+
+**Tech Stack:** Python, Scikit-learn, Gradient Boosting, ESP32, Flask, REST APIs
+
+- Developed an end-to-end IoT and ML platform integrating ESP32 sensors to collect real-time temperature, humidity, CO₂, soil moisture, and light intensity data.
+- Trained a Gradient Boosting Regressor achieving approximately 95% prediction accuracy on growth outcomes using multi-sensor time-series data.
+- Built a Flask cloud dashboard for live monitoring, analytics, and automated recommendations to optimize growing conditions.
+
+---
+
+## 💼 Experience
+
+**AI & ML Intern | JSL Works Pvt. Ltd.**
+*November 2026 – Present*
+
+- Designing LLM-powered agents with tool calling, multi-step reasoning, and goal-oriented execution.
+- Building and optimizing RAG pipelines, prompt strategies, and agent evaluation workflows.
+- Developing Python backend services and tool integrations for AI agents.
+
+**Cyber Security Intern | RootNik Labs Cyber Security Pvt. Ltd.**
+*June 2026 – July 2026*
+
+- Conducted VAPT and SAST assessments to identify vulnerabilities in web applications, APIs, and networks.
+- Evaluated authentication, authorization, input validation, and application security.
+- Performed security testing to identify and help address potential security risks.
+
+---
+
+## 🏆 Achievements & Certifications
+
+- Top 10 Finalist – Prototype Design For Mankind, ICCPDM, HIT Kolkata.
+- AWS – Fundamentals of Machine Learning and Artificial Intelligence.
+- Samsung Innovation Campus – Artificial Intelligence.
+- Anthropic – AI Fluency Framework & Foundations.
+
+---
+
+## 💻 Coding Profiles
 
 <p>
-  <!--
-  <img alt="Python" src="https://img.shields.io/badge/-Python-1a73e8?style=flat-square&logo=python&logoColor=black" height="25" />
-  <img alt="C++" src="https://img.shields.io/badge/-C++-E10098?style=flat-square&logo=cplusplus&logoColor=black" height="25" />
-  <img alt="C" src="https://img.shields.io/badge/-C%20Programming-311C87?style=flat-square&logo=codio&logoColor=black" height="25" />
-  <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=black" height="25" />
-  <img alt="CSS" src="https://img.shields.io/badge/-CSS-007ACC?style=flat-square&logo=css3&logoColor=black" height="25" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-yellow?style=flat-square&logo=javascript&logoColor=black" height="25" />
-  <img alt="ScikitLearn" src="https://img.shields.io/badge/-ScikitLearn-007ACC?style=flat-square&logo=scikitlearn&logoColor=black" height="25" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/-TensorFlow-FB542B?style=flat-square&logo=tensorflow&logoColor=black" height="25" />
-  <img alt="Keras" src="https://img.shields.io/badge/-Keras-DD0031?style=flat-square&logo=keras&logoColor=black" height="25" />
-  <img alt="OpenCV" src="https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=black" height="25" />
-  <img alt="NumPy" src="https://img.shields.io/badge/-NumPy-2596be?style=flat-square&logo=numpy&logoColor=black" height="25" />
-  <img alt="Pandas" src="https://img.shields.io/badge/-Pandas-430098?style=flat-square&logo=pandas&logoColor=black" height="25" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=black" height="25" />
-  <img alt="Azure" src="https://img.shields.io/badge/-Microsoft%20Azure-007FFF?style=flat-square&logo=microsoftazure&logoColor=black" height="25" />
-  <img alt="AWS" src="https://img.shields.io/badge/-Amazon%20Web%20Services-232F3E?style=flat-square&logo=amazonaws&logoColor=black" height="25" />
-  <img alt="AWSS3" src="https://img.shields.io/badge/-AWS%20S3-569A31?style=flat-square&logo=amazons3&logoColor=black" height="25" />
-  <img alt="AWSLambda" src="https://img.shields.io/badge/-AWS%20Lambda-FF6000?style=flat-square&logo=awslambda&logoColor=black" height="25" />
-  <img alt="AWSDynamoDB" src="https://img.shields.io/badge/-AWS%20DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=black" height="25" />
-  <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=black" height="25" />
-  <img alt="Git" src="https://img.shields.io/badge/-Git-E34F26?style=flat-square&logo=git&logoColor=black" height="25" />
-  <img alt="Heroku" src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku&logoColor=white" height="25" />
-  -->
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" alt="python" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" alt="c" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/anaconda/anaconda-original.svg" alt="conda" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/valohai/ml-logos/blob/master/keras.svg" alt="keras" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/pytorch/pytorch-original.svg" alt="pytorch" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original.svg" alt="numpy" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg" alt="pandas" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/opencv/opencv-original.svg" alt="opencv" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" alt="postgresql" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" alt="git" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" alt="docker" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/azure/azure-original.svg" alt="azure" height="40"/>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/streamlit/streamlit-original.svg" alt="aws" height="40"//>
-  <img width="1px" src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" />
-
+  <a href="https://leetcode.com/sayan069">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="https://github.com/Sayan-Official-32">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
-<br />
+---
 
-## 🤖 GitHub Stats:
+## 📊 GitHub Statistics
 
-|<a href="https://github-readme-stats-mu-ochre-71.vercel.app/api?username=Sayan-Official-32&show_icons=true&include_all_commits=true&theme=swift&hide_border=true"><img align="center" src="https://github-readme-stats-mu-ochre-71.vercel.app/api?username=Sayan-Official-32&show_icons=true&include_all_commits=true&theme=swift&hide_border=true" alt="Sayan's github stats" /></a>|<a href="https://github-readme-stats-mu-ochre-71.vercel.app/api/top-langs/?username=Sayan-Official-32&layout=compact&show_icons=true&theme=swift&hide_border=true"><img align="center" src="https://github-readme-stats-mu-ochre-71.vercel.app/api/top-langs/?username=Sayan-Official-32&layout=compact&show_icons=true&theme=swift&hide_border=true" /></a>|
-| ------------- | ------------- |
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sayan-Official-32&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayan-Official-32&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Sayan-Official-32&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sayan-paul-562497284">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Sayan-Official-32">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://leetcode.com/sayan069">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="mailto:sayanpaul0685@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Building intelligent solutions, one innovation at a time."</i>
+</p>
