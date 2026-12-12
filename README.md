@@ -22,7 +22,11 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Sayan-Official-32&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+<img
+  src="https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev/counter.svg?username=Sayan-Official-32"
+  alt="Sayan's Unique GitHub Profile Visitors"
+/>
 <img src="https://img.shields.io/github/followers/Sayan-Official-32?style=for-the-badge&color=blue&label=FOLLOWERS" alt="Followers"/>
 
 </div>
