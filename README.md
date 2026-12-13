@@ -23,10 +23,12 @@
 <br/><br/>
 
 
+
 <img
-  src="https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev/counter.svg?username=Sayan-Official-32"
-  alt="Sayan's Unique GitHub Profile Visitors"
+  src="https://sayan-github-counter.aicoder001.workers.dev/counter.svg?username=Sayan-Official-32"
+  alt="GitHub Profile Views"
 />
+
 <img src="https://img.shields.io/github/followers/Sayan-Official-32?style=for-the-badge&color=blue&label=FOLLOWERS" alt="Followers"/>
 
 </div>
